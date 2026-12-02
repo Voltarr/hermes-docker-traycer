@@ -8,6 +8,21 @@
 
 ---
 
+
+---
+
+## 🛡️ The 5-Second Agent Security Audit
+
+Wondering if your coding agent is currently running with dangerous host privileges on your Mac? Run this 1-line check in your terminal to inspect your exposure:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Voltarr/hermes-docker-traycer/main/audit.sh | bash
+```
+
+If the audit detects unconfined root execution or readable SSH keys in your workspace, trap the agent in Docker with AgentJail.
+
+---
+
 ## Why AgentJail Exists
 
 Autonomous AI coding agents (Hermes, Claude Code, Codex) require terminal execution and filesystem privileges. Running them natively on macOS gives an autonomous LLM raw root-level access to your personal documents, SSH keys, passwords, and local network.
