@@ -1,8 +1,17 @@
-# AgentJail: Hermes Docker Sandbox Bridge for macOS & Traycer
+# AgentJail: Turnkey Docker Sandbox for macOS AI Agents
 
-> **Run Hermes Agent securely inside an isolated Docker container while driving it through Traycer on macOS — with zero permission errors, non-root security, and automatic Apple Silicon & Intel Mac support.**
+> **Stop giving autonomous AI coding agents raw root access to your Mac. Trap Hermes, Claude Code, and Codex inside an unprivileged Docker container with zero permission errors, non-root isolation, and 1-command setup.**
 
-[![Purchase Turnkey Bundle](https://img.shields.io/badge/Instant%20Download-Stripe%20%2419-blue?style=for-the-badge&logo=stripe)](https://buy.stripe.com/bJecMX5g1eAZ7lC2Jm5os00)
+---
+
+### ⚡ Quick Start: Choose Your Setup
+
+| 📦 **Turnkey Installer Bundle ($19)** *(Recommended)* | 🛠️ **DIY Build from Source** *(Free)* |
+| :--- | :--- |
+| • **Instant 1-Click Installer** (`install.sh` auto-detects architecture)<br>• **Pre-configured Docker Compose** & pre-mapped volumes<br>• **Automated Traycer Bridge** with smart-TTY negotiation<br>• **Architecture Blueprint** & AI Intelligence Cheatsheets<br>• Lifetime updates & priority setup support | • Manual Docker & socket configuration<br>• Inspect & clone open-source raw scripts<br>• Manual virtiofs permissions patching<br>• Community-supported |
+| 👉 **[Instant Download via Stripe ($19)](https://buy.stripe.com/bJecMX5g1eAZ7lC2Jm5os00)** | Run `git clone` & configure manually below |
+
+---
 
 ![Architecture Blueprint](assets/architecture.png)
 
@@ -87,8 +96,16 @@ Before running the installer, ensure you have:
 
 ## Step-by-Step Installation Order
 
-### Step 1: Download & Unpack the Bundle
-Clone the repository or download the turnkey bundle:
+### Step 1: Get the Package
+
+#### Option A: The $19 Turnkey Commercial Bundle (Fastest)
+1. Download the pre-packaged bundle from Stripe: **[Buy Turnkey Bundle ($19)](https://buy.stripe.com/bJecMX5g1eAZ7lC2Jm5os00)**
+2. Unzip `agentjail-bundle.zip` and run:
+   ```bash
+   cd ~/Downloads/agentjail-bundle && ./install.sh
+   ```
+
+#### Option B: Build from Open-Source Repository (DIY)
 ```bash
 git clone https://github.com/Voltarr/hermes-docker-traycer.git
 cd hermes-docker-traycer
