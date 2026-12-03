@@ -4,12 +4,11 @@
 
 ---
 
-### ⚡ Quick Start: Choose Your Setup
+### ⚡ Get AgentJail
 
-| 📦 **Turnkey Installer Bundle ($19)** *(Recommended)* | 🛠️ **DIY Build from Source** *(Free)* |
-| :--- | :--- |
-| • **Instant 1-Click Installer** (`install.sh` auto-detects architecture)<br>• **Pre-configured Docker Compose** & pre-mapped volumes<br>• **Automated Traycer Bridge** with smart-TTY negotiation<br>• **Architecture Blueprint** & AI Intelligence Cheatsheets<br>• Lifetime updates & priority setup support | • Manual Docker & socket configuration<br>• Inspect & clone open-source raw scripts<br>• Manual virtiofs permissions patching<br>• Community-supported |
-| 👉 **[Instant Download via Stripe ($19)](https://buy.stripe.com/bJecMX5g1eAZ7lC2Jm5os00)** | Run `git clone` & configure manually below |
+AgentJail is a commercial developer security sandbox for macOS & Windows.
+
+👉 **[Download Turnkey Bundle ($19 via Stripe)](https://buy.stripe.com/bJecMX5g1eAZ7lC2Jm5os00)**
 
 ---
 
@@ -96,20 +95,13 @@ Before running the installer, ensure you have:
 
 ## Step-by-Step Installation Order
 
-### Step 1: Get the Package
+### Step 1: Download & Unpack the Bundle
 
-#### Option A: The $19 Turnkey Commercial Bundle (Fastest)
-1. Download the pre-packaged bundle from Stripe: **[Buy Turnkey Bundle ($19)](https://buy.stripe.com/bJecMX5g1eAZ7lC2Jm5os00)**
-2. Unzip `agentjail-bundle.zip` and run:
+1. Purchase and download the turnkey bundle: **[Buy Turnkey Bundle ($19)](https://buy.stripe.com/bJecMX5g1eAZ7lC2Jm5os00)**
+2. Unzip `agentjail-bundle.zip` and open your terminal:
    ```bash
    cd ~/Downloads/agentjail-bundle && ./install.sh
    ```
-
-#### Option B: Build from Open-Source Repository (DIY)
-```bash
-git clone https://github.com/Voltarr/hermes-docker-traycer.git
-cd hermes-docker-traycer
-```
 *(Note: If you downloaded `agentjail-bundle.zip`, macOS places it in `~/Downloads` by default. Unzip it and run `cd ~/Downloads/agentjail-bundle`. If your browser saves downloads to your Desktop or a custom folder, adjust the `cd` path to match where you unzipped it, e.g. `cd ~/Desktop/agentjail-bundle`).*
 
 ### Step 2: Run the 1-Click Installer
