@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%" style="background:#0a0e17; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="100%" stop-color="#141c2b"/>
+    </linearGradient>
+    <linearGradient id="m4Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="i7Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="i5Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="motherGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1196" height="796" x="2" y="2" fill="none" stroke="#212936" stroke-width="2" rx="12"/>
+
+  <!-- Header -->
+  <g transform="translate(60, 50)">
+    <text x="0" y="0" font-size="28" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">Voltarr Labs: Autonomous Compute Fleet Architecture</text>
+    <text x="0" y="26" font-size="14" font-weight="500" fill="#94a3b8">Heterogeneous Multi-Node Software Factory · Private Mesh over Tailscale</text>
+  </g>
+
+  <!-- Central Mesh Bus -->
+  <g transform="translate(60, 360)">
+    <rect width="1080" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="540" y="36" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle" letter-spacing="1">ENCRYPTED TAILSCALE MESH BUS (100.x.y.z · ZERO INGRESS EXPOSURE)</text>
+  </g>
+
+  <!-- Node 1: M4 Mac Studio (The Brain) -->
+  <g transform="translate(60, 110)" filter="url(#glow)">
+    <rect width="525" height="220" rx="10" fill="url(#m4Grad)" stroke="#a855f7" stroke-width="1.8"/>
+    <rect x="20" y="20" width="34" height="34" rx="6" fill="#a855f7" fill-opacity="0.2"/>
+    <text x="37" y="42" font-size="18" fill="#c084fc" text-anchor="middle">🧠</text>
+    <text x="68" y="34" font-size="18" font-weight="800" fill="#f8fafc">M4 Mac Studio (Command &amp; Control Hub)</text>
+    <text x="68" y="52" font-size="12" font-weight="600" fill="#a855f7">Apple M4 Max · 64 GB Unified RAM · Gateway Host</text>
+
+    <text x="24" y="90" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Local Model Inference:</tspan> Ornith 35B running in GPU cores at zero API cost</text>
+    <text x="24" y="115" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Orchestration Gateway:</tspan> Leonardo Agent dispatching jobs to fleet nodes</text>
+    <text x="24" y="140" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Acoustic Audio Core:</tspan> CoreAudio driver testing &amp; high-res signal engineering</text>
+    <text x="24" y="165" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Master Repositories:</tspan> ProVu, AgentJail, and What's That Noise GitHub hubs</text>
+    
+    <line x1="262" y1="220" x2="262" y2="250" stroke="#a855f7" stroke-width="2"/>
+  </g>
+
+  <!-- Node 2: Mother (Cold Vault) -->
+  <g transform="translate(615, 110)" filter="url(#glow)">
+    <rect width="525" height="220" rx="10" fill="url(#motherGrad)" stroke="#f59e0b" stroke-width="1.8"/>
+    <rect x="20" y="20" width="34" height="34" rx="6" fill="#f59e0b" fill-opacity="0.2"/>
+    <text x="37" y="42" font-size="18" fill="#fbbf24" text-anchor="middle">🏛️</text>
+    <text x="68" y="34" font-size="18" font-weight="800" fill="#f8fafc">Mother (Synology NAS · Model Vault)</text>
+    <text x="68" y="52" font-size="12" font-weight="600" fill="#f59e0b">High-Capacity RAID Storage · 100.116.226.60</text>
+
+    <text x="24" y="90" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Automated Model Scouting:</tspan> Bi-weekly cron archiving breakthrough weights</text>
+    <text x="24" y="115" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Cold Storage Archive:</tspan> 32B–70B open weights &amp; high-capacity datasets</text>
+    <text x="24" y="140" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Disaster Recovery:</tspan> Immutable project checkpoints &amp; repository mirrors</text>
+    <text x="24" y="165" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Hardware Upgrades:</tspan> Continuous VRAM footprint monitoring against roadmap</text>
+
+    <line x1="262" y1="220" x2="262" y2="250" stroke="#f59e0b" stroke-width="2"/>
+  </g>
+
+  <!-- Node 3: i7Node1 (The Heavy Muscle) -->
+  <g transform="translate(60, 450)" filter="url(#glow)">
+    <rect width="525" height="230" rx="10" fill="url(#i7Grad)" stroke="#3b82f6" stroke-width="1.8"/>
+    <rect x="20" y="20" width="34" height="34" rx="6" fill="#3b82f6" fill-opacity="0.2"/>
+    <text x="37" y="42" font-size="18" fill="#60a5fa" text-anchor="middle">⚙️</text>
+    <text x="68" y="34" font-size="18" font-weight="800" fill="#f8fafc">i7node1 (High-Performance Worker)</text>
+    <text x="68" y="52" font-size="12" font-weight="600" fill="#3b82f6">Intel Core i7 · Multi-threaded Compute · 100.89.149.67</text>
+
+    <text x="24" y="90" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Autonomous CI Runner:</tspan> Pulls git commits and runs heavy test suites</text>
+    <text x="24" y="115" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">C++ &amp; NDK Compilations:</tspan> Builds cross-platform binaries without M4 load</text>
+    <text x="24" y="140" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Security Scanner:</tspan> Automated OSV.dev &amp; CISA KEV package vulnerability audits</text>
+    <text x="24" y="165" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Fail-Closed Verification:</tspan> Independent test harness prevents hallucinations</text>
+    <text x="24" y="190" font-size="11" font-weight="600" fill="#38bdf8">Ultra-low 2.7 ms local mesh latency to M4 Studio</text>
+  </g>
+
+  <!-- Node 4: i5Node3 (The Headless Scout) -->
+  <g transform="translate(615, 450)" filter="url(#glow)">
+    <rect width="525" height="230" rx="10" fill="url(#i5Grad)" stroke="#10b981" stroke-width="1.8"/>
+    <rect x="20" y="20" width="34" height="34" rx="6" fill="#10b981" fill-opacity="0.2"/>
+    <text x="37" y="42" font-size="18" fill="#34d399" text-anchor="middle">🛡️</text>
+    <text x="68" y="34" font-size="18" font-weight="800" fill="#f8fafc">i5node3 (Hermes Docker Sandbox Node)</text>
+    <text x="68" y="52" font-size="12" font-weight="600" fill="#10b981">Intel Core i5 · 16 GB RAM · Docker Engine · 100.78.154.71</text>
+
+    <text x="24" y="90" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">AgentJail Docker Sandbox:</tspan> Non-root (UID 502) isolated execution cage</text>
+    <text x="24" y="115" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">24/7 Intelligence Scout:</tspan> Scheduled Reddit &amp; RSS feed scrapers for newsletters</text>
+    <text x="24" y="140" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Stakeout Acoustic Rig:</tspan> Overnight 8-hour continuous acoustic stress testing</text>
+    <text x="24" y="165" font-size="13" fill="#cbd5e1">• <tspan font-weight="700" fill="#f8fafc">Zero-Touch Operation:</tspan> Runs headless 24/7 in background with zero M4 drag</text>
+    <text x="24" y="190" font-size="11" font-weight="600" fill="#34d399">Verified passwordless SSH + Taildrop pipeline active</text>
+  </g>
+
+  <!-- Footer Info -->
+  <g transform="translate(60, 740)">
+    <rect width="1080" height="40" rx="6" fill="#131b26" stroke="#212936"/>
+    <text x="20" y="25" font-size="12" fill="#94a3b8">Voltarr Labs Architecture Principle: <tspan fill="#f8fafc" font-weight="600">The M4 commands, the nodes execute, and independent verification prevents hallucinations.</tspan></text>
+  </g>
+</svg>
